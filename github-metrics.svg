@@ -2021,9 +2021,9 @@
                 <div class="category column">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="73.93258426966293 329"/>
-                    <text x="60" y="50" dominant-baseline="central">220</text>
-                    <text x="60" y="80" dominant-baseline="central" class="secondary">/979</text>
+                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="73.6717791411043 329"/>
+                    <text x="60" y="50" dominant-baseline="central">219</text>
+                    <text x="60" y="80" dominant-baseline="central" class="secondary">/978</text>
                   </svg>
                   <span class="title">Easy</span>
                 </div>
@@ -2031,9 +2031,9 @@
                 <div class="category column">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="19.245125348189415 329"/>
-                    <text x="60" y="50" dominant-baseline="central">126</text>
-                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2154</text>
+                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="19.388863109048724 329"/>
+                    <text x="60" y="50" dominant-baseline="central">127</text>
+                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2155</text>
                   </svg>
                   <span class="title">Medium</span>
                 </div>
@@ -2133,7 +2133,7 @@
           
             <span>These metrics include private contributions</span>
           
-          <span>Last updated 1 Dec 2026, 22:07:41 (timezone Asia/Taipei) with lowlighter/metrics@3.34.0-beta</span>
+          <span>Last updated 2 Dec 2026, 21:32:00 (timezone Asia/Taipei) with lowlighter/metrics@3.34.0-beta</span>
         </footer>
       
 
